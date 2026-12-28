@@ -4,4 +4,4 @@ A personal workout tracker built on *Poliquin Principles*: tempo-based lifting, 
 
 Workout data is stored only on the device that uses the app. Nothing is sent to GitHub or anywhere else.
 
-Live app: https://YOUR-USERNAME.github.io/kaizen/
+Live app: https://YOUR-USERNAME.github.io/kaizen/ 
